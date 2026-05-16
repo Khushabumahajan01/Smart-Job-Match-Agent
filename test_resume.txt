@@ -1,0 +1,12 @@
+John Doe
+Backend Developer
+
+Experience:
+- 3 years as a Python Developer building RESTful APIs using FastAPI and Flask.
+- 1 year as an AI Engineer, working with LLMs, NLP, RAG architecture, and Prompt Engineering.
+- Experience with Docker, CI/CD, and deploying applications on Vercel and AWS.
+
+Education:
+- B.S. in Computer Science, State University
+
+Skills: Python, FastAPI, NLP, RAG, LLM, Docker, SQL, Machine Learning
