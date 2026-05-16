@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Job Match Agent
 
 An AI-powered Job Recommendation REST API using FastAPI, Sentence-Transformers, and Google Gemini.
@@ -57,3 +58,6 @@ This application is fully compatible with Vercel's serverless environment.
 2. `vercel login`
 3. `vercel --prod`
 4. Add `GEMINI_API_KEY` to Vercel's Environment Variables.
+=======
+# Smart-Job-Match-Agent
+>>>>>>> 8e3348c05bc09ce5fe57a1b188b090f6baeeb746
